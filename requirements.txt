@@ -1,0 +1,10 @@
+langchain>=0.3
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-anthropic>=0.3
+langgraph>=0.2
+faiss-cpu>=1.7
+pydantic>=2.0
+pandas>=2.0
+streamlit>=1.35
+icd10-cm>=0.0.5

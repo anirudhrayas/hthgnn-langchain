@@ -1,0 +1,13 @@
+{
+  "version": "v4",
+  "version_name": "v4_mtehr_dbmtl_1000ep",
+  "checkpoint": "/home/ahrayas/projects/mimic_htgnn/disease-transfer/outputs/v4_mtehr_dbmtl_1000ep/model_best.pt",
+  "graph_path": "/home/ahrayas/projects/mimic_htgnn/disease-transfer/data/graphs/mimic_clique_graph_mtehr_pretrained.pkl",
+  "labels_path": "/home/ahrayas/projects/mimic_htgnn/disease-transfer/data/graphs/mimic_labels_mtehr.pkl",
+  "entity_path": "/home/ahrayas/projects/mimic_htgnn/disease-transfer/data/graphs/mimic_graph_entity_mapping.pkl",
+  "drug_vocab_type": "ndc_prefix",
+  "drug_vocab_size": 351,
+  "n_visits": 58976,
+  "n_heads": 8,
+  "feat_drop": 0.3
+}
